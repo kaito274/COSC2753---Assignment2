@@ -10,7 +10,7 @@ seaborn
 scikit-learn==1.2.2
 scikit-image==0.20.0
 imagehash==4.3.1
-tensorflow==2.10.0
+tensorflow==2.12.1
 tensorflow-addons==0.20.0
 tensorflow-gpu==2.10.0
 tensorflow-intel==2.16.1
